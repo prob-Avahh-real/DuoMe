@@ -5,10 +5,10 @@ from dotenv import load_dotenv
 import sys
 import json
 
-# 添加Second-Me的路径到系统路径
+# 添加DuoMe的路径到系统路径
 sys.path.append(os.path.join(os.path.dirname(__file__), 'lpm_kernel'))
 
-from lpm_kernel.kernel import SecondMeKernel
+from lpm_kernel.kernel import DuoMeKernel
 from lpm_kernel.utils import load_config
 
 # 配置日志
@@ -24,14 +24,14 @@ class WeChatBot:
         self.bot = Bot(cache_path='wxpy.pkl')
         logger.info("微信机器人初始化成功")
         
-        # 初始化Second-Me
+        # 初始化DuoMe
         try:
             config = load_config()
-            self.second_me = SecondMeKernel(config)
-            logger.info("Second-Me初始化成功")
+            self.duome = DuoMeKernel(config)
+            logger.info("DuoMe初始化成功")
         except Exception as e:
-            logger.error(f"Second-Me初始化失败: {str(e)}")
-            self.second_me = None
+            logger.error(f"DuoMe初始化失败: {str(e)}")
+            self.duome = None
         
     def handle_message(self, msg):
         """处理接收到的消息"""
@@ -43,12 +43,12 @@ class WeChatBot:
             # 记录接收到的消息
             logger.info(f"收到来自 {sender.name} 的消息: {content}")
             
-            if self.second_me is None:
-                msg.reply("抱歉，Second-Me服务未正确初始化，请稍后再试。")
+            if self.duome is None:
+                msg.reply("抱歉，DuoMe服务未正确初始化，请稍后再试。")
                 return
                 
-            # 调用Second-Me处理消息
-            response = self.second_me.process_message(content)
+            # 调用DuoMe处理消息
+            response = self.duome.process_message(content)
             
             # 如果响应是字典，转换为字符串
             if isinstance(response, dict):

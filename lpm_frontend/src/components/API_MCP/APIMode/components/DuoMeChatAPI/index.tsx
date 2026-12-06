@@ -6,7 +6,7 @@ import { useState, useMemo } from 'react';
 import { useLoadInfoStore } from '@/store/useLoadInfoStore';
 import { copyToClipboard } from '@/utils/copy';
 
-const SecondMeChatAPI = () => {
+const DuoMeChatAPI = () => {
   const [copied, setCopied] = useState(false);
   const loadInfo = useLoadInfoStore((state) => state.loadInfo);
   const isRegistered = useMemo(() => {
@@ -33,7 +33,7 @@ const SecondMeChatAPI = () => {
         <div className="flex items-center justify-between gap-2 p-4">
           <div className="flex items-center text-center gap-2">
             <div className="bg-blue-50 rounded-md p-2">⚡️</div>
-            <div className="font-extrabold text-xl">Second Me Chat API</div>
+            <div className="font-extrabold text-xl">DuoMe Chat API</div>
           </div>
           <div className="flex items-center">
             <Badge status={isRegistered ? 'success' : 'error'} />
@@ -71,7 +71,7 @@ const SecondMeChatAPI = () => {
             icon={<span className="mr-2">📄</span>}
             onClick={() => {
               window.open(
-                'https://github.com/mindverse/Second-Me/blob/master/docs/Public%20Chat%20API.md',
+                'https://github.com/prob-Avahh-real/DuoMe/blob/master/docs/Public%20Chat%20API.md',
                 '_blank'
               );
             }}
@@ -83,7 +83,7 @@ const SecondMeChatAPI = () => {
       </div>
 
       <div className="bg-[#FEFCFB] flex flex-col border border-solid border-gray-200 rounded-md shadow-sm p-4 gap-4">
-        <div className="text-lg font-medium">Second Me Chat API Documentation</div>
+        <div className="text-lg font-medium">DuoMe Chat API Documentation</div>
         <div className="text-sm">
           This API is used to create chat completions, process provided messages, and generate
           responses. The API supports streaming responses and is compatible with OpenAI format.
@@ -93,4 +93,4 @@ const SecondMeChatAPI = () => {
   );
 };
 
-export default SecondMeChatAPI;
+export default DuoMeChatAPI;

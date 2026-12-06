@@ -48,7 +48,7 @@ const ModelConfigModal = (props: IProps) => {
     return (
       <div className="flex flex-col items-center">
         <Image
-          alt="SecondMe Logo"
+          alt="DuoMe Logo"
           className="object-contain"
           height={40}
           src="/images/single_logo.png"
@@ -239,8 +239,8 @@ const ModelConfigModal = (props: IProps) => {
       <div className="flex flex-col items-center">
         <div className="flex flex-col items-center gap-2">
           <p className="mb-1 text-sm text-gray-500">
-            Configure models used for training data synthesis for Second Me, and as external
-            reference models that Second Me can consult during usage.
+            Configure models used for training data synthesis for DuoMe, and as external
+            reference models that DuoMe can consult during usage.
           </p>
           <Radio.Group
             buttonStyle="solid"

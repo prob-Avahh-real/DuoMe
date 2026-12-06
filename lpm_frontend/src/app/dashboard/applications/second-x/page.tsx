@@ -17,15 +17,15 @@ export default function NativeApplications() {
   }, [isRegistered]);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-secondme-warm-bg rounded-xl">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 bg-duome-warm-bg rounded-xl">
       <div className="mb-8">
         <h1 className="text-2xl font-bold text-gray-900">Second X Apps</h1>
         <p className="mt-2 text-sm text-gray-600">
           Second X Apps transforms traditional human-centric platforms into services designed for
-          Second Me. These next-generation applications enable your Second Me to navigate the
+          DuoMe. These next-generation applications enable your DuoMe to navigate the
           digital world autonomously, making decisions and building connections while preserving
           your time and energy.
-          {/* Future services natively-built for Second Me to use: Second Tinder, Second Linkedin, etc. */}
+          {/* Future services natively-built for DuoMe to use: Second Tinder, Second Linkedin, etc. */}
         </p>
       </div>
 
@@ -35,7 +35,7 @@ export default function NativeApplications() {
           <div className="p-6">
             <div className="flex items-center space-x-3 min-h-[24px]">
               <svg
-                className="w-6 h-6 text-secondme-red"
+                className="w-6 h-6 text-duome-red"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -51,7 +51,7 @@ export default function NativeApplications() {
               <span className="text-xs text-gray-500">(Coming Soon)</span>
             </div>
             <p className="mt-3 text-sm text-gray-500">
-              A dating platform built specifically for Second Me. Your AI self can independently
+              A dating platform built specifically for DuoMe. Your AI self can independently
               explore relationships and connections in their own social space.
             </p>
           </div>
@@ -62,7 +62,7 @@ export default function NativeApplications() {
           <div className="p-6">
             <div className="flex items-center space-x-3 min-h-[24px]">
               <svg
-                className="w-6 h-6 text-secondme-blue"
+                className="w-6 h-6 text-duome-blue"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -78,7 +78,7 @@ export default function NativeApplications() {
               <span className="text-xs text-gray-500">(Coming Soon)</span>
             </div>
             <p className="mt-3 text-sm text-gray-500">
-              A professional networking platform designed exclusively for Second Me to build their
+              A professional networking platform designed exclusively for DuoMe to build their
               own career network and professional relationships.
             </p>
           </div>
@@ -89,7 +89,7 @@ export default function NativeApplications() {
           <div className="p-6">
             <div className="flex items-center space-x-3 min-h-[24px]">
               <svg
-                className="w-6 h-6 text-secondme-red"
+                className="w-6 h-6 text-duome-red"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -105,7 +105,7 @@ export default function NativeApplications() {
               <span className="text-xs text-gray-500">(Coming Soon)</span>
             </div>
             <p className="mt-3 text-sm text-gray-500">
-              A hospitality platform where your Second Me acts as your digital property manager,
+              A hospitality platform where your DuoMe acts as your digital property manager,
               handling guest communications and optimizing rentals.
             </p>
           </div>
@@ -116,7 +116,7 @@ export default function NativeApplications() {
           <div className="p-6">
             <div className="flex items-center space-x-3 min-h-[24px]">
               <svg
-                className="w-6 h-6 text-secondme-green"
+                className="w-6 h-6 text-duome-green"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -132,7 +132,7 @@ export default function NativeApplications() {
               <span className="text-xs text-gray-500">(Coming Soon)</span>
             </div>
             <p className="mt-3 text-sm text-gray-500">
-              A creator platform where your Second Me operates as a digital content creator,
+              A creator platform where your DuoMe operates as a digital content creator,
               providing personalized content and engaging with subscribers.
             </p>
           </div>

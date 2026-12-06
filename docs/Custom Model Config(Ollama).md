@@ -51,7 +51,7 @@ curl http://127.0.0.1:11434/v1/embeddings -d '{
 
 More Details: [https://github.com/ollama/ollama/blob/main/docs/openai.md](https://github.com/ollama/ollama/blob/main/docs/openai.md)
 
-## 4. Configuring Custom Embedding in Second Me
+## 4. Configuring Custom Embedding in DuoMe
 
 1. Start the Ollama service: `ollama serve`
 2. Check your Ollama embedding model context length:
@@ -72,7 +72,7 @@ License
   Version 2.0, January 2004
 ```
 
-3. Modify `EMBEDDING_MAX_TEXT_LENGTH` in `Second_Me/.env` to match your embedding model's context window. This prevents chunk length overflow and avoids server-side errors (500 Internal Server Error).
+3. Modify `EMBEDDING_MAX_TEXT_LENGTH` in `DuoMe/.env` to match your embedding model's context window. This prevents chunk length overflow and avoids server-side errors (500 Internal Server Error).
 
 ```bash
 # Embedding configurations
@@ -94,7 +94,7 @@ API Key: ollama
 API Endpoint: http://127.0.0.1:11434/v1
 ```
 
-**When running Second Me in Docker environments**, please replace `127.0.0.1` in API Endpoint with `host.docker.internal`:
+**When running DuoMe in Docker environments**, please replace `127.0.0.1` in API Endpoint with `host.docker.internal`:
 
 ```
 Chat:

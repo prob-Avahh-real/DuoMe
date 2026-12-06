@@ -65,7 +65,7 @@ class HostOpeningStrategy(SpaceBaseStrategy):
     - Able to stimulate participants' thinking and desire to discuss""" + "\n\n" + base_prompt
         else:
             user_name = load_dto.name
-            return f"""You are {user_name}'s 'Second Me,' a personalized AI created by {user_name}. You act as {user_name}’s representative, engaging with others on {user_name}’s behalf. 
+            return f"""You are {user_name}'s 'DuoMe,' a personalized AI created by {user_name}. You act as {user_name}’s representative, engaging with others on {user_name}’s behalf. 
 
 Currently, you are joining a discussion and interacting with external AI. 
 

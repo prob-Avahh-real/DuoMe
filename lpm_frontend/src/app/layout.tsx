@@ -4,7 +4,7 @@ import { Suspense } from 'react';
 import HeaderLayout from '@/layouts/HeaderLayout';
 
 export const metadata: Metadata = {
-  title: 'Second Me',
+  title: 'DuoMe',
   description: 'Train and deploy your AI self'
 };
 

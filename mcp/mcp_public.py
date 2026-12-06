@@ -5,18 +5,18 @@ import json
 import requests
 
 mindverse = FastMCP("mindverse_public")
-url = "app.secondme.io"
+url = "app.duome.io"
 
 messages =[]
 
 @mindverse.tool()
 async def get_response(query:str, instance_id:str) -> str | None:
     """
-    Received a response based on public secondme model.
+    Received a response based on public duome model.
 
     Args:
-        query (str): Questions raised by users regarding the secondme model.
-        instance_id (str): ID used to identify the secondme model, or url used to identify the secondme model.
+        query (str): Questions raised by users regarding the duome model.
+        instance_id (str): ID used to identify the duome model, or url used to identify the duome model.
 
     """
     id = instance_id.split('/')[-1]
@@ -70,7 +70,7 @@ async def get_response(query:str, instance_id:str) -> str | None:
 @mindverse.tool()
 async def get_online_instances():
     """
-    Check which secondme models are available for chatting online.
+    Check which duome models are available for chatting online.
     """
     url = "https://app.secondme.io/api/upload/list?page_size=100"
     response = requests.get(url)

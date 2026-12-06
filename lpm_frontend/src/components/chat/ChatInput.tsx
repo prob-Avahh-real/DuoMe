@@ -40,7 +40,7 @@ export default function ChatInput({ onSendMessage, disabled = false }: ChatInput
             }
           }}
           onKeyDown={handleKeyPress}
-          placeholder="Message Second Me..."
+          placeholder="Message DuoMe..."
           rows={1}
           value={message}
         />

@@ -21,36 +21,36 @@ const applications: ApplicationCard[] = [
   {
     title: 'API & MCP',
     description:
-      'APIs and MCPs allow you to build custom Second Me apps and extend its functionality.',
+      'APIs and MCPs allow you to build custom DuoMe apps and extend its functionality.',
     image: '/images/app_api_mcp.png',
     route: ROUTER_PATH.APPLICATIONS_API_MCP
   },
   {
     title: 'Roleplay Apps',
     description:
-      'Give your Second Me different personas to express themselves naturally in various scenarios.',
-    image: '/images/app_secondme_apps.png',
+      'Give your DuoMe different personas to express themselves naturally in various scenarios.',
+    image: '/images/app_duome_apps.png',
     route: ROUTER_PATH.APPLICATIONS_ROLEPLAY
   },
   {
     title: 'Network Apps',
     description:
-      'Create spaces where multiple Second Mes work together to complete shared missions.',
-    image: '/images/app_secondme_network.png',
+      'Create spaces where multiple DuoMes work together to complete shared missions.',
+    image: '/images/app_duome_network.png',
     route: ROUTER_PATH.APPLICATIONS_NETWORK
   },
   {
     title: 'Second X Apps',
     description:
-      'Future services natively-built for Second Me to use: Second Tinder, Second Linkedin, etc.',
+      'Future services natively-built for DuoMe to use: Second Tinder, Second Linkedin, etc.',
 
-    // description: 'Envision a world where software services are built to serve your digital self. "Second X" is our vision for next-gen apps that support Second Me agents directly. Stay tuned—this feature is not yet available.',
+    // description: 'Envision a world where software services are built to serve your digital self. "Second X" is our vision for next-gen apps that support DuoMe agents directly. Stay tuned—this feature is not yet available.',
     image: '/images/app_native_applications.png',
     route: ROUTER_PATH.APPLICATIONS_SECOND_X
   },
   {
     title: 'Integrations',
-    description: 'Integrate Second Me with other services to extend its functionality.',
+    description: 'Integrate DuoMe with other services to extend its functionality.',
     image: '/images/step_2.png',
     route: ROUTER_PATH.APPLICATIONS_INTEGRATIONS
   }
@@ -68,7 +68,7 @@ export default function ApplicationsPage() {
       <div className="max-w-6xl w-full mx-auto">
         <div className="mb-14">
           <h1 className="text-3xl font-bold text-gray-900 mb-3">
-            Second Me is the Foundation to Build Your Identity Apps
+            DuoMe is the Foundation to Build Your Identity Apps
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl">
             Beyond basic chat, you create specialized roles, personalized tasks, collaborate in

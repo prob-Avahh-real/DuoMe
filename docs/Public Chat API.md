@@ -98,7 +98,7 @@ curl -X POST "https://app.secondme.io/api/chat/{instance_id}" \
 import http.client
 import json
 
-url = "app.secondme.io"
+url = "app.duome.io"
 path = "/api/chat/{instance_id}"           
 
 headers = {"Content-Type": "application/json"}

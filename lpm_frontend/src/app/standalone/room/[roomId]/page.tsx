@@ -20,7 +20,7 @@ import { Divider } from 'antd';
 
 // Mock data
 const getAvatarUrl = (id: string) => {
-  // This should return the corresponding avatar URL based on the actual SecondMe ID
+  // This should return the corresponding avatar URL based on the actual DuoMe ID
   // Currently using a simple placeholder image
   return `https://api.dicebear.com/7.x/bottts/svg?seed=${id}`;
 };

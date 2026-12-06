@@ -29,9 +29,9 @@ export default function AddParticipantModal({ open, onClose, onAdd }: AddPartici
     });
   };
 
-  const handleSecondMeSelect = (value: string) => {
-    const [secondMeName, instanceId] = value.split('|');
-    const url = `https://app.secondme.io/${secondMeName}/${instanceId}`;
+  const handleDuoMeSelect = (value: string) => {
+    const [duoMeName, instanceId] = value.split('|');
+    const url = `https://app.secondme.io/${duoMeName}/${instanceId}`;
 
     form.setFieldsValue({ portalUrl: url });
     setShowSelectModal(false);
@@ -40,8 +40,8 @@ export default function AddParticipantModal({ open, onClose, onAdd }: AddPartici
 
   const handleConfirmSelect = () => {
     selectForm.validateFields().then((values) => {
-      if (values.selectedSecondMe) {
-        handleSecondMeSelect(values.selectedSecondMe);
+      if (values.selectedDuoMe) {
+        handleDuoMeSelect(values.selectedDuoMe);
       } else {
         setShowSelectModal(false);
       }
@@ -116,7 +116,7 @@ export default function AddParticipantModal({ open, onClose, onAdd }: AddPartici
       ]}
       onCancel={onClose}
       open={open}
-      title="Add Second Me as Participant"
+      title="Add DuoMe as Participant"
     >
       <Form
         form={form}
@@ -128,18 +128,18 @@ export default function AddParticipantModal({ open, onClose, onAdd }: AddPartici
       >
         <div className="mb-2">
           <Form.Item
-            label="Second Me URL"
+            label="DuoMe URL"
             name="portalUrl"
-            rules={[{ required: true, message: 'Please enter the Second Me URL' }]}
+            rules={[{ required: true, message: 'Please enter the DuoMe URL' }]}
           >
-            <Input placeholder="Enter Second Me URL" />
+            <Input placeholder="Enter DuoMe URL" />
           </Form.Item>
           <div className="flex justify-end -mt-2 mb-2">
             <span
               className="text-blue-500 text-xs cursor-pointer"
               onClick={() => setShowSelectModal(true)}
             >
-              Choose from registered Second Me
+              Choose from registered DuoMe
             </span>
           </div>
         </div>
@@ -162,16 +162,16 @@ export default function AddParticipantModal({ open, onClose, onAdd }: AddPartici
         ]}
         onCancel={() => setShowSelectModal(false)}
         open={showSelectModal}
-        title="Select Registered Second Me"
+        title="Select Registered DuoMe"
       >
         <Form form={selectForm} layout="vertical">
           <Form.Item
-            name="selectedSecondMe"
-            rules={[{ required: true, message: 'Please select a Second Me' }]}
+            name="selectedDuoMe"
+            rules={[{ required: true, message: 'Please select a DuoMe' }]}
           >
             <Select
               onPopupScroll={handlePopupScroll}
-              placeholder="Select a registered Second Me"
+              placeholder="Select a registered DuoMe"
               size="large"
               style={{ width: '100%' }}
             >

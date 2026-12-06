@@ -7,7 +7,7 @@ export default function GitHubStars() {
   const [stars, setStars] = useState<number | null>(null);
 
   useEffect(() => {
-    fetch('https://api.github.com/repos/mindverse/Second-Me')
+    fetch('https://api.github.com/repos/prob-Avahh-real/DuoMe')
       .then((res) => res.json())
       .then((data) => {
         if (data.stargazers_count !== undefined) {

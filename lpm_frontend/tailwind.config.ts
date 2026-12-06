@@ -11,7 +11,7 @@ export default {
       colors: {
         background: 'var(--background)',
         foreground: 'var(--foreground)',
-        secondme: {
+        duome: {
           'warm-bg': '#FDF8F3',
           blue: '#4A90E2',
           green: '#50B86B',

@@ -1,6 +1,6 @@
-# Second-Me
+# DuoMe
 
-![Second Me](https://github.com/mindverse/Second-Me/blob/master/images/cover.png) <div align="center"> </div> Our Vision Companies like OpenAI built "Super AI" that threatens human independence. We crave individuality: AI that amplifies, not erases, **YOU**.
+![DuoMe](https://github.com/prob-Avahh-real/DuoMe/blob/master/images/cover.png) <div align="center"> </div> Our Vision Companies like OpenAI built "Super AI" that threatens human independence. We crave individuality: AI that amplifies, not erases, **YOU**.
 
 ## 用途与 Target 判定
 

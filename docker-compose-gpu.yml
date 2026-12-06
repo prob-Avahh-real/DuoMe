@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: ${DOCKER_BACKEND_DOCKERFILE:-Dockerfile.backend.cuda}
-    container_name: second-me-backend
+    container_name: duome-backend
     restart: unless-stopped
     ports:
       - "8002:8002"
@@ -37,13 +37,13 @@ services:
               count: all
               capabilities: [gpu]
     networks:
-      - second-me-network
+      - duome-network
 
   frontend:
     build:
       context: .
       dockerfile: Dockerfile.frontend
-    container_name: second-me-frontend
+    container_name: duome-frontend
     restart: unless-stopped
     ports:
       - "3000:3000"
@@ -63,10 +63,10 @@ services:
           # Memory reservation
           memory: 1G
     networks:
-      - second-me-network
+      - duome-network
 
 networks:
-  second-me-network:
+  duome-network:
     driver: bridge
 
 volumes:

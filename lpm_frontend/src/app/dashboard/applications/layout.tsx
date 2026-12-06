@@ -22,7 +22,7 @@ export default function ApplicationsLayout({ children }: { children: React.React
   }, []);
 
   return (
-    <div className="h-full bg-secondme-warm-bg">
+    <div className="h-full bg-duome-warm-bg">
       {children}
       {/* Register AI Modal */}
       <Modal
@@ -59,7 +59,7 @@ export default function ApplicationsLayout({ children }: { children: React.React
         </div>
       </Modal>
 
-      {/* Publish Second Me Modal */}
+      {/* Publish DuoMe Modal */}
       <RegisterUploadModal
         onClose={() => {
           setShowPublishModal(false);

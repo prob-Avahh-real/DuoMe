@@ -52,11 +52,11 @@ export default function PlaygroundChat() {
     const name = loadInfo?.name || 'user';
 
     if (modelType === 'chat') {
-      return `You are ${name}'s "Second Me", which is a personalized AI created by ${name}. You can help ${name} answer questions based on your understanding of ${name}'s background information and past records.`;
+      return `You are ${name}'s "DuoMe", which is a personalized AI created by ${name}. You can help ${name} answer questions based on your understanding of ${name}'s background information and past records.`;
     }
 
     if (modelType === 'thinking') {
-      return `You are ${name}'s "Second Me", and you are currently in conversation with ${name}.
+      return `You are ${name}'s "DuoMe", and you are currently in conversation with ${name}.
             Your task is to help ${name} answer relevant questions based on your understanding of ${name}'s background information and past records.
             Please ensure your answers meet ${name}'s needs and provide precise solutions based on their historical information and personal preferences.
 
@@ -68,7 +68,7 @@ export default function PlaygroundChat() {
             Your output format must follow the following structure:
 
             <think>  
-            As "Second Me"'s thinking process, analyze the relationships between ${name}'s background information, historical records and the questions raised, deriving reasonable solution approaches.  
+            As "DuoMe"'s thinking process, analyze the relationships between ${name}'s background information, historical records and the questions raised, deriving reasonable solution approaches.  
             </think>
             <answer>  
             This is the final answer for ${name}, ensuring the response is precise and meets their needs, while being systematic and information-dense.
@@ -331,7 +331,7 @@ export default function PlaygroundChat() {
       {/* Main chat area */}
       <div className="flex-1 flex flex-col bg-white">
         <div className="flex items-center justify-between px-6 py-3 border-b">
-          <h2 className="text-lg font-semibold">Chat with Second Me</h2>
+          <h2 className="text-lg font-semibold">Chat with DuoMe</h2>
           <button className="text-sm text-gray-600 hover:text-gray-900" onClick={handleClearChat}>
             Clear Chat
           </button>

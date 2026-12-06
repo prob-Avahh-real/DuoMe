@@ -11,7 +11,7 @@ export default function OnboardingTutorial({ onComplete, onClose }: OnboardingTu
   const steps = [
     {
       title: 'Define Your Identity',
-      description: 'Start by defining your identity - this is the foundation of your Second Me.',
+      description: 'Start by defining your identity - this is the foundation of your DuoMe.',
       image: '/images/step_1.png'
     },
     {
@@ -20,21 +20,21 @@ export default function OnboardingTutorial({ onComplete, onClose }: OnboardingTu
       image: '/images/step_2.png'
     },
     {
-      title: 'Train Your Second Me',
+      title: 'Train Your DuoMe',
       description: 'Train your AI model, learning your identity, experience and preferences.',
       image: '/images/step_3.png'
     },
     {
       title: 'Join AI Network',
       description:
-        'Explore interactions between your Second Me and other AI entities in the network.',
+        'Explore interactions between your DuoMe and other AI entities in the network.',
       image: '/images/step_4.png'
     }
   ];
 
   return (
     <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-[100]">
-      <div className="bg-secondme-warm-bg rounded-2xl p-10 max-w-6xl w-full shadow-2xl border-2 border-gray-800/10 relative overflow-hidden">
+      <div className="bg-duome-warm-bg rounded-2xl p-10 max-w-6xl w-full shadow-2xl border-2 border-gray-800/10 relative overflow-hidden">
         {/* Background gradient decorations */}
         <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-orange-50 opacity-70" />
         <div className="absolute -bottom-20 -left-20 w-64 h-64 rounded-full bg-orange-50 opacity-70" />
@@ -55,7 +55,7 @@ export default function OnboardingTutorial({ onComplete, onClose }: OnboardingTu
         </button>
 
         <div className="relative z-10">
-          <h1 className="text-3xl font-bold mb-3 text-gray-900">How to Create Your Second Me</h1>
+          <h1 className="text-3xl font-bold mb-3 text-gray-900">How to Create Your DuoMe</h1>
           <p className="text-lg text-gray-600 max-w-3xl mb-8">
             Follow these simple steps to build your digital identity foundation.
           </p>

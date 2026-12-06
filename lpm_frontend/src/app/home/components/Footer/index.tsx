@@ -20,10 +20,10 @@ const Footer = (props: IProps) => {
     >
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row items-center justify-center gap-3">
-          <span className="font-medium text-secondme-navy text-sm">See Demos:</span>
+          <span className="font-medium text-duome-navy text-sm">See Demos:</span>
           <div className="flex flex-wrap justify-center gap-x-4 gap-y-2">
             <a
-              className="text-sm text-secondme-blue hover:text-secondme-blue/80 hover:underline flex items-center gap-1"
+              className="text-sm text-duome-blue hover:text-duome-blue/80 hover:underline flex items-center gap-1"
               href="https://youtu.be/TogHaqdExvc"
               rel="noopener noreferrer"
               target="_blank"
@@ -32,7 +32,7 @@ const Footer = (props: IProps) => {
               Walkthrough Video
             </a>
             <a
-              className="text-sm text-secondme-blue hover:text-secondme-blue/80 hover:underline flex items-center gap-1"
+              className="text-sm text-duome-blue hover:text-duome-blue/80 hover:underline flex items-center gap-1"
               href="https://app.secondme.io/example/ama"
               rel="noopener noreferrer"
               target="_blank"
@@ -41,7 +41,7 @@ const Footer = (props: IProps) => {
               Felix AMA (Roleplay)
             </a>
             <a
-              className="text-sm text-secondme-blue hover:text-secondme-blue/80 hover:underline flex items-center gap-1"
+              className="text-sm text-duome-blue hover:text-duome-blue/80 hover:underline flex items-center gap-1"
               href="https://app.secondme.io/example/brainstorming"
               rel="noopener noreferrer"
               target="_blank"
@@ -50,7 +50,7 @@ const Footer = (props: IProps) => {
               Brainstorming (Network)
             </a>
             <a
-              className="text-sm text-secondme-blue hover:text-secondme-blue/80 hover:underline flex items-center gap-1"
+              className="text-sm text-duome-blue hover:text-duome-blue/80 hover:underline flex items-center gap-1"
               href="https://app.secondme.io/example/Icebreaker"
               rel="noopener noreferrer"
               target="_blank"

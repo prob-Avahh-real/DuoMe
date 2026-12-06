@@ -17,7 +17,7 @@ interface IProps {
 
 const tools: Tool[] = [
   {
-    name: 'Second Me Chat API',
+    name: 'DuoMe Chat API',
     description: 'Connect your application with external APIs and services.'
   },
   {

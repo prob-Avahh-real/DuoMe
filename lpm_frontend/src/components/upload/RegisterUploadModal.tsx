@@ -144,7 +144,7 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
 
   const handleRegister = async () => {
     if (!currentUpload) {
-      messageApi.warning('No Second Me available to register');
+      messageApi.warning('No DuoMe available to register');
 
       return;
     }
@@ -178,8 +178,8 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
         );
       }
     } catch (error) {
-      console.error('Failed to register Second Me:', error);
-      messageApi.error('Failed to register Second Me');
+      console.error('Failed to register DuoMe:', error);
+      messageApi.error('Failed to register DuoMe');
     } finally {
       setRegisterLoading(false);
     }
@@ -187,7 +187,7 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
 
   const handleDelete = async (upload: Upload) => {
     if (!upload.upload_name || !upload.instance_id) {
-      messageApi.error('Invalid Second Me data');
+      messageApi.error('Invalid DuoMe data');
 
       return;
     }
@@ -205,7 +205,7 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
         throw new Error(res.data.message);
       }
     } catch {
-      messageApi.error('Failed to delete Second Me');
+      messageApi.error('Failed to delete DuoMe');
     } finally {
       setRegisterLoading(false);
       startPolling();
@@ -223,7 +223,7 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
 
     return (
       <div className="flex flex-col">
-        <div className="text-sm leading-5 text-indigo-600 mb-1 font-medium">Second Me URL</div>
+        <div className="text-sm leading-5 text-indigo-600 mb-1 font-medium">DuoMe URL</div>
         <div className="flex justify-between items-center bg-indigo-50 p-4 rounded-lg shadow-sm border border-indigo-100 relative">
           <div className="text-sm text-indigo-700 truncate w-[90%]">
             https://app.secondme.io/{currentUpload.upload_name}/{currentUpload.instance_id}
@@ -257,7 +257,7 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
           <div className="text-sm leading-5 text-indigo-600 font-medium">Chat Endpoint</div>
           <a
             className="flex items-center"
-            href="https://github.com/mindverse/Second-Me/blob/master/docs/Public%20Chat%20API.md"
+            href="https://github.com/prob-Avahh-real/DuoMe/blob/master/docs/Public%20Chat%20API.md"
             rel="noreferrer"
             target="_blank"
           >
@@ -306,7 +306,7 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
       title={
         <div className="flex items-center gap-2 text-lg">
           <GlobalOutlined className="text-blue-500" />
-          <span>Join the Second Me Network</span>
+          <span>Join the DuoMe Network</span>
         </div>
       }
       width={800}
@@ -314,15 +314,15 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
       {contextHolder}
       <div className="mb-4 px-2">
         <Typography.Paragraph className="text-gray-600">
-          Connect your Second Me to the global network to interact with other digital minds. Publish
-          your Second Me to make it discoverable and accessible to others.
+          Connect your DuoMe to the global network to interact with other digital minds. Publish
+          your DuoMe to make it discoverable and accessible to others.
         </Typography.Paragraph>
       </div>
       <div className="flex gap-6">
-        {/* Left Side - Current Second Me Status */}
+        {/* Left Side - Current DuoMe Status */}
         <div className="w-3/5 space-y-4">
           <h3 className="text-base font-medium text-blue-600 border-b border-blue-200 pb-2 flex items-center gap-2">
-            <ApiOutlined /> Current Second Me Status
+            <ApiOutlined /> Current DuoMe Status
           </h3>
           <div className="space-y-2 max-h-[450px] overflow-y-auto pr-2">
             {currentUpload ? (
@@ -380,12 +380,12 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
                     </p>
                     <p className="text-xs text-indigo-500 mt-1.5">
                       {isRegistered
-                        ? 'Your Second Me is registered and discoverable'
-                        : 'Toggle to register your Second Me on the network'}
+                        ? 'Your DuoMe is registered and discoverable'
+                        : 'Toggle to register your DuoMe on the network'}
                     </p>
                   </div>
                   <Tooltip
-                    title={isRegistered ? 'Unregister your Second Me' : 'Register your Second Me'}
+                    title={isRegistered ? 'Unregister your DuoMe' : 'Register your DuoMe'}
                   >
                     <div className="transform hover:scale-105 transition-transform duration-200 ml-4">
                       {' '}
@@ -418,8 +418,8 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
                         <ApiOutlined /> Public Access Control
                       </p>
                       <p className="text-xs text-green-500 mt-1.5">
-                        When enabled, anyone can access your Second Me and invite it to Spaces. When
-                        disabled, your Second Me will not be accessible.
+                        When enabled, anyone can access your DuoMe and invite it to Spaces. When
+                        disabled, your DuoMe will not be accessible.
                       </p>
                     </div>
                     <div className="transform hover:scale-105 transition-transform duration-200 ml-4">
@@ -444,16 +444,16 @@ export default function RegisterUploadModal({ open, onClose }: RegisterUploadMod
                     <CloseCircleOutlined style={{ fontSize: '24px' }} />
                   </div>
                 </div>
-                <p className="text-gray-500 font-medium">No Second Me Available</p>
+                <p className="text-gray-500 font-medium">No DuoMe Available</p>
                 <p className="text-sm text-gray-400 mt-2">
-                  You need to create a Second Me before joining the network
+                  You need to create a DuoMe before joining the network
                 </p>
               </div>
             )}
           </div>
         </div>
 
-        {/* Right Side - Registered Second Me List */}
+        {/* Right Side - Registered DuoMe List */}
         <div className="w-2/5 space-y-4 relative pb-8">
           <h3 className="text-base font-medium text-purple-600 border-b border-purple-200 pb-2 flex items-center gap-2">
             <GlobalOutlined /> Network Members{' '}

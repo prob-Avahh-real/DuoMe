@@ -37,7 +37,7 @@ display_header() {
     echo ' ███████║███████╗╚██████╗╚██████╔╝██║ ╚████║██████╔╝      ██║ ╚═╝ ██║███████╗'
     echo ' ╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚═════╝       ╚═╝     ╚═╝╚══════╝'
     echo -e "${NC}"
-    echo -e "${BOLD}Second-Me Setup Script v${VERSION}${NC}"
+    echo -e "${BOLD}DuoMe Setup Script v${VERSION}${NC}"
     echo -e "${GRAY}$(date)${NC}\n"
     
     if [ -n "$title" ]; then
@@ -366,7 +366,7 @@ build_frontend() {
 
 # Show help information
 show_help() {
-    echo -e "${BOLD}Second-Me Setup Script v${VERSION}${NC}"
+    echo -e "${BOLD}DuoMe Setup Script v${VERSION}${NC}"
     echo -e "Usage: $0 [options] [command]"
     echo
     echo -e "Commands:"
@@ -608,7 +608,7 @@ parse_args() {
 # Main function
 main() {
     # Display welcome message
-    display_header "Second-Me Complete Installation"
+    display_header "DuoMe Complete Installation"
     
     # Parse command line arguments
     parse_args "$@"

@@ -1,4 +1,4 @@
-# Second Me Covenant Code of Conduct
+# DuoMe Covenant Code of Conduct
 
 ## Our Pledge
 

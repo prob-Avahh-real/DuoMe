@@ -7,11 +7,11 @@ import OnboardingTutorial from '../../../../components/OnboardingTutorial';
 import { ROUTER_PATH } from '@/utils/router';
 import { message } from 'antd';
 
-interface CreateSecondMeProps {
+interface CreateDuoMeProps {
   onClose: () => void;
 }
 
-export default function CreateSecondMe({ onClose }: CreateSecondMeProps) {
+export default function CreateDuoMe({ onClose }: CreateDuoMeProps) {
   const router = useRouter();
   const [showTutorial, setShowTutorial] = useState(true);
   const [name, setName] = useState('');
@@ -108,7 +108,7 @@ export default function CreateSecondMe({ onClose }: CreateSecondMeProps) {
         <OnboardingTutorial onClose={onClose} onComplete={() => setShowTutorial(false)} />
       ) : (
         <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-[100]">
-          <div className="bg-secondme-warm-bg rounded-2xl p-10 max-w-2xl w-full shadow-2xl border-2 border-gray-800/10 relative overflow-hidden">
+          <div className="bg-duome-warm-bg rounded-2xl p-10 max-w-2xl w-full shadow-2xl border-2 border-gray-800/10 relative overflow-hidden">
             {/* Background gradient decorations */}
             <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-orange-50 opacity-70" />
             <div className="absolute -bottom-20 -left-20 w-64 h-64 rounded-full bg-orange-50 opacity-70" />
@@ -126,10 +126,10 @@ export default function CreateSecondMe({ onClose }: CreateSecondMeProps) {
                     className="block text-[15px] font-medium text-gray-700 font-sans"
                     htmlFor="name"
                   >
-                    Second Me Name
+                    DuoMe Name
                   </label>
                   <p className="text-sm text-gray-500 mt-1 leading-relaxed font-sans">
-                    This name will represent you, and your Second Me.
+                    This name will represent you, and your DuoMe.
                   </p>
                   <input
                     className={`mt-1.5 block w-full px-4 py-2.5 rounded-lg border bg-white shadow-[3px_3px_0px_0px_rgba(0,0,0,0.03)] focus:border-gray-400 focus:ring-2 focus:ring-gray-400/20 transition-all font-sans text-[15px] placeholder:text-gray-400 placeholder:text-[15px] ${nameError ? 'border-red-500' : 'border-gray-800/10'}`}
@@ -167,10 +167,10 @@ export default function CreateSecondMe({ onClose }: CreateSecondMeProps) {
                     className="block text-[15px] font-medium text-gray-700 font-sans"
                     htmlFor="email"
                   >
-                    Email of Second Me
+                    Email of DuoMe
                   </label>
                   <p className="text-sm text-gray-500 mt-1 leading-relaxed font-sans">
-                    This email will be used as a contact point for your Second Me. You can use your
+                    This email will be used as a contact point for your DuoMe. You can use your
                     own email address.
                   </p>
                   <input

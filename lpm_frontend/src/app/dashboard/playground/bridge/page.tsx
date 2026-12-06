@@ -70,9 +70,9 @@ export default function BridgeMode() {
             <h1 className="text-2xl font-semibold text-gray-900">Bridge Mode</h1>
             <p className="text-sm text-gray-600 mt-1">
               Bridge Mode acts as a context-aware bridge between you and other AI systems or
-              services. Your Second Me personalizes both outgoing and incoming information, creating
+              services. Your DuoMe personalizes both outgoing and incoming information, creating
               a seamless experience tailored uniquely to you. This bidirectional context enhancement
-              is a core function of Second Me.
+              is a core function of DuoMe.
             </p>
           </div>
 

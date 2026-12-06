@@ -121,7 +121,7 @@ const TrainingConfiguration: React.FC<TrainingConfigurationProps> = ({
         </button>
       </div>
       <p className="text-gray-600 mb-6 leading-relaxed">
-        {`Configure how your Second Me will be trained using your memory data and identity. Then click 'Start Training'.`}
+        {`Configure how your DuoMe will be trained using your memory data and identity. Then click 'Start Training'.`}
       </p>
 
       <div className="space-y-6">
@@ -214,10 +214,10 @@ const TrainingConfiguration: React.FC<TrainingConfigurationProps> = ({
           <div className="flex flex-col gap-2">
             <div className="flex items-center justify-between">
               <h4 className="text-base font-semibold text-gray-800 mb-1">
-                Step 2: Choose Base Model for Training Second Me
+                Step 2: Choose Base Model for Training DuoMe
               </h4>
               <span className="text-xs text-gray-500">
-                Base model for training your Second Me. Choose based on your available system
+                Base model for training your DuoMe. Choose based on your available system
                 resources.
               </span>
             </div>

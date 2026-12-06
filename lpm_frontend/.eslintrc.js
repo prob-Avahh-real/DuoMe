@@ -21,7 +21,7 @@ module.exports = {
   settings: {
     'import/resolver': {
       typescript: {
-        project: 'Second-Me/lpm_frontend/tsconfig.json'
+        project: 'DuoMe/lpm_frontend/tsconfig.json'
       },
       node: {
         extensions: ['.js', '.jsx', '.ts', '.tsx']

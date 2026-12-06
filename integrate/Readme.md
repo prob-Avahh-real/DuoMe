@@ -1,10 +1,10 @@
-# Second-Me WeChat Bot 集成指南
+# DuoMe WeChat Bot 集成指南
 
-这个项目将 Second-Me 与微信机器人进行集成，让您可以通过微信与您的 Second-Me 进行交互。
+这个项目将 DuoMe 与微信机器人进行集成，让您可以通过微信与您的 DuoMe 进行交互。
 
 ## 功能特点
 
-- 🤖 将 Second-Me 无缝接入微信
+- 🤖 将 DuoMe 无缝接入微信
 - 💬 支持文本消息的智能回复
 - 🔄 自动化的消息处理流程
 - 📝 完整的日志记录
@@ -14,19 +14,19 @@
 
 - Python 3.8+
 - WeChat 个人账号
-- Second-Me 项目环境
+- DuoMe 项目环境
 
 ## 快速开始
 
 1. 克隆项目并安装依赖：
 ```bash
-git clone https://github.com/mindverse/second-me.git
-cd second-me/integrate
+git clone https://github.com/prob-Avahh-real/DuoMe.git
+cd duome/integrate
 pip install -r requirements.txt
 ```
 
 2. 配置环境：
-   - 确保 Second-Me 的配置文件正确设置
+   - 确保 DuoMe 的配置文件正确设置
    - 检查 `.env` 文件中的必要配置
 
 3. 运行机器人：

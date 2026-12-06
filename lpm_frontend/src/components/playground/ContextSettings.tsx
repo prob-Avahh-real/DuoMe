@@ -59,7 +59,7 @@ export default function ContextSettings({ settings, onSettingsChange }: ContextS
                 <div class="bg-white rounded-xl max-w-2xl p-6 m-4 space-y-4 relative shadow-xl">
                   <h3 class="text-xl font-semibold">Hybrid Chat Architecture</h3>
                   <div class="space-y-4 text-gray-600">
-                    <p>Your SecondMe uses a hybrid architecture that combines personal memory with advanced AI capabilities:</p>
+                    <p>Your DuoMe uses a hybrid architecture that combines personal memory with advanced AI capabilities:</p>
                     
                     <div class="space-y-2">
                       <h4 class="font-medium text-gray-900">1. Memory Retrieval (L0/L1)</h4>
@@ -72,7 +72,7 @@ export default function ContextSettings({ settings, onSettingsChange }: ContextS
 
                     <div class="space-y-2">
                       <h4 class="font-medium text-gray-900">2. Support Model</h4>
-                      <p>For complex tasks, SecondMe can consult a more powerful AI model to:</p>
+                      <p>For complex tasks, DuoMe can consult a more powerful AI model to:</p>
                       <ul class="list-disc pl-5 space-y-1">
                         <li>Break down complex problems</li>
                         <li>Provide step-by-step reasoning</li>
@@ -80,7 +80,7 @@ export default function ContextSettings({ settings, onSettingsChange }: ContextS
                       </ul>
                     </div>
 
-                    <p class="text-sm italic">By combining your memories with support model capabilities, Second Me can tackle both personal conversations and complex problem-solving tasks effectively.</p>
+                    <p class="text-sm italic">By combining your memories with support model capabilities, DuoMe can tackle both personal conversations and complex problem-solving tasks effectively.</p>
                   </div>
                   <button class="absolute top-4 right-4 p-2 text-gray-400 hover:text-gray-600" onclick="this.parentElement.parentElement.remove()">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -112,7 +112,7 @@ export default function ContextSettings({ settings, onSettingsChange }: ContextS
         <div className="flex items-start justify-between">
           <div className="max-w-[235px]">
             <label className="font-medium">Memory Retrieval</label>
-            <p className="text-sm text-gray-500">Configure how Second Me accesses your memories</p>
+            <p className="text-sm text-gray-500">Configure how DuoMe accesses your memories</p>
           </div>
           <div className="pt-1">
             <button
@@ -134,7 +134,7 @@ export default function ContextSettings({ settings, onSettingsChange }: ContextS
 
         <div className="space-y-2">
           <label className="font-medium">System Prompt</label>
-          <p className="text-sm text-gray-500">Configure the base behavior of your SecondMe</p>
+          <p className="text-sm text-gray-500">Configure the base behavior of your DuoMe</p>
           <textarea
             className="w-full h-32 px-3 py-2 border rounded-lg resize-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
             onChange={(e) =>

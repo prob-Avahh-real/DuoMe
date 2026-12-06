@@ -58,12 +58,12 @@ export default function RoomCard({ room, onClick }: RoomCardProps) {
                 title={participant.id}
               >
                 <img
-                  alt={participant.name || `SecondMe ${index + 1}`}
+                  alt={participant.name || `DuoMe ${index + 1}`}
                   className="w-6 h-6 rounded-full border border-white"
                   src={getAvatarUrl(participant.id)}
                 />
                 <span className="text-xs text-gray-600">
-                  {participant.name || `SecondMe ${index + 1}`}
+                  {participant.name || `DuoMe ${index + 1}`}
                 </span>
               </div>
             ))}

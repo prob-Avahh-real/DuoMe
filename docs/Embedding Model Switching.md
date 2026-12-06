@@ -15,7 +15,7 @@ When using different embedding models (like switching from OpenAI to Ollama mode
 
 ## Handling Dimension Mismatches
 
-Second Me now includes automatic detection and handling of embedding dimension mismatches. When you switch between embedding models with different dimensions, the system will:
+DuoMe now includes automatic detection and handling of embedding dimension mismatches. When you switch between embedding models with different dimensions, the system will:
 
 1. Detect the dimension of the new embedding model
 2. Check if the existing ChromaDB collections have a different dimension

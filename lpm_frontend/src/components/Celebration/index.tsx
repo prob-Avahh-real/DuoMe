@@ -14,7 +14,7 @@ interface CelebrationEffectProps {
 const CelebrationEffect: React.FC<CelebrationEffectProps> = ({ isVisible, onClose }) => {
   const [showMessage, setShowMessage] = useState(false);
   const loadInfo = useLoadInfoStore((state) => state.loadInfo);
-  const secondMeName = loadInfo?.name || 'Second Me';
+  const duoMeName = loadInfo?.name || 'DuoMe';
 
   function randomInRange(min: number, max: number) {
     return Math.random() * (max - min) + min;
@@ -86,7 +86,7 @@ const CelebrationEffect: React.FC<CelebrationEffectProps> = ({ isVisible, onClos
     <div className="fixed inset-0 flex items-center justify-center z-[100]">
       <motion.div
         animate={{ opacity: 1 }}
-        className="bg-secondme-warm-bg p-10 rounded-2xl shadow-2xl max-w-md w-full h-[380px] text-center border-2 border-gray-800/10 relative overflow-hidden"
+        className="bg-duome-warm-bg p-10 rounded-2xl shadow-2xl max-w-md w-full h-[380px] text-center border-2 border-gray-800/10 relative overflow-hidden"
         initial={{ opacity: 0 }}
         transition={{ duration: 0.5 }}
       >
@@ -131,10 +131,10 @@ const CelebrationEffect: React.FC<CelebrationEffectProps> = ({ isVisible, onClos
             </motion.h2>
             <div>
               <p className="text-gray-700 mb-2 text-lg">
-                <span className="font-bold">{secondMeName}</span> has been born
+                <span className="font-bold">{duoMeName}</span> has been born
               </p>
               <p className="text-gray-600 mb-4 text-sm leading-relaxed">
-                Your Second Me has learned from your identity and memories, and is now ready to
+                Your DuoMe has learned from your identity and memories, and is now ready to
                 chat, share spaces, and connect with other AIs in the network.
               </p>
             </div>

@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Logging utilities for Second-Me scripts
+# Logging utilities for DuoMe scripts
 # This file contains common logging functions that can be used by other scripts
 
 # Color definitions

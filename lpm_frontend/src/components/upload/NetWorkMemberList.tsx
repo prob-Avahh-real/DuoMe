@@ -125,7 +125,7 @@ const NetWorkMemberList = () => {
           </div>
         </div>
         <p className="text-gray-600 font-medium">Network is Empty</p>
-        <p className="text-sm text-gray-400 mt-2">Be the first to join the Second Me network!</p>
+        <p className="text-sm text-gray-400 mt-2">Be the first to join the DuoMe network!</p>
       </div>
     );
   }

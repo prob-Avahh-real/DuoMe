@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import CreateSecondMe from '@/app/home/components/Create';
+import CreateDuoMe from '@/app/home/components/Create';
 import dynamic from 'next/dynamic';
 import type { ILoadInfo } from '@/service/info';
 import { getCurrentInfo, getUploadCount } from '@/service/info';
@@ -71,7 +71,7 @@ export default function Home() {
   if (!isMounted) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center p-4 relative bg-white">
-        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-secondme-blue" />
+        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-duome-blue" />
       </div>
     );
   }
@@ -99,7 +99,7 @@ export default function Home() {
           className={`transition-opacity duration-700 ease-in-out ${contentVisible ? 'opacity-100' : 'opacity-0'}`}
         >
           <h1 className="text-5xl md:text-6xl font-bold mb-3 mx-auto leading-tight px-4 flex items-center justify-center">
-            <img alt="Second Me Logo" className="h-20 md:h-28 mr-5" src="/images/single_logo.png" />
+            <img alt="DuoMe Logo" className="h-20 md:h-28 mr-5" src="/images/single_logo.png" />
             <span
               className="bg-gradient-to-br from-[#1E293B] to-[#475569] bg-clip-text text-transparent drop-shadow-sm inline-block tracking-[0.01em] font-[Calistoga]"
               style={{
@@ -124,7 +124,7 @@ export default function Home() {
             style={{ transitionDelay: '400ms', color: '#64748B' }}
           >
             <span className="font-medium text-[#334155]">{count}</span>{' '}
-            <span>Second Me in network</span>
+            <span>DuoMe in network</span>
           </div>
         </div>
 
@@ -138,14 +138,14 @@ export default function Home() {
               </button>
             ) : (
               <button className="btn-primary" onClick={() => setShowCreate(true)}>
-                Create my Second Me
+                Create my DuoMe
               </button>
             )}
           </div>
         )}
       </div>
 
-      {showCreate && <CreateSecondMe onClose={() => setShowCreate(false)} />}
+      {showCreate && <CreateDuoMe onClose={() => setShowCreate(false)} />}
 
       {/* Quick examples section - Moved to the bottom of the page */}
       <Footer className={contentVisible ? 'opacity-100' : 'opacity-0'} />

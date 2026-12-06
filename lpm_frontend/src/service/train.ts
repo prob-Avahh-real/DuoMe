@@ -53,14 +53,14 @@ export type StageName =
   | 'activating_the_memory_matrix'
   | 'synthesize_your_life_narrative'
   | 'prepare_training_data_for_deep_comprehension'
-  | 'training_to_create_second_me';
+  | 'training_to_create_duome';
 
 export type StageDisplayName =
   | 'Downloading the Base Model'
   | 'Activating the Memory Matrix'
   | 'Synthesize Your Life Narrative'
   | 'Prepare Training Data for Deep Comprehension'
-  | 'Training to create Second Me';
+  | 'Training to create DuoMe';
 
 export interface TrainProgress {
   stages: TrainStage[];

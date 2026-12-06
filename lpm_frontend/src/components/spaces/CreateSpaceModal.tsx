@@ -19,10 +19,10 @@ interface CreateSpaceModalProps {
       roleDescription?: string;
     }[];
   }) => void;
-  currentSecondMe: string;
+  currentDuoMe: string;
 }
 
-function CreateSpaceModal({ onClose, onSubmit, currentSecondMe, open }: CreateSpaceModalProps) {
+function CreateSpaceModal({ onClose, onSubmit, currentDuoMe, open }: CreateSpaceModalProps) {
   const [form] = Form.useForm();
   const [showAddParticipantModal, setShowAddParticipantModal] = useState(false);
   const [formValid, setFormValid] = useState(false);
@@ -59,22 +59,22 @@ function CreateSpaceModal({ onClose, onSubmit, currentSecondMe, open }: CreateSp
       const urlParts = url.split('/');
 
       if (urlParts.length >= 4) {
-        return urlParts[3]; // This should be the Second Me name
+        return urlParts[3]; // This should be the DuoMe name
       }
 
-      return 'Unknown Second Me';
+      return 'Unknown DuoMe';
     } catch (error) {
       console.error('Error extracting name from URL:', error);
 
-      return 'Unknown Second Me';
+      return 'Unknown DuoMe';
     }
   };
 
   const [participants, setParticipants] = useState([
     {
-      url: currentSecondMe,
-      name: extractNameFromUrl(currentSecondMe),
-      avatar: `https://api.dicebear.com/7.x/avataaars/svg?seed=${currentSecondMe}`,
+      url: currentDuoMe,
+      name: extractNameFromUrl(currentDuoMe),
+      avatar: `https://api.dicebear.com/7.x/avataaars/svg?seed=${currentDuoMe}`,
       roleDescription: 'Host of this space'
     }
   ]);
@@ -95,7 +95,7 @@ function CreateSpaceModal({ onClose, onSubmit, currentSecondMe, open }: CreateSp
         const newSpace = await addSpace({
           title: values.name,
           objective: values.objective,
-          host: currentSecondMe,
+          host: currentDuoMe,
           participants: participantUrls,
           participants_info: participantsInfo
         });

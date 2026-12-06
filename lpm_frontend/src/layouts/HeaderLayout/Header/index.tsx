@@ -56,7 +56,7 @@ export function Header() {
         <div className="flex-none">
           <Link className="flex items-center space-x-2" href="/">
             <Image
-              alt="SecondMe Logo"
+              alt="DuoMe Logo"
               className="object-contain"
               height={40}
               src="/images/logo.png"
@@ -81,7 +81,7 @@ export function Header() {
             href="https://secondme.io"
             rel="noopener noreferrer"
             target="_blank"
-            title="Learn about Second Me"
+            title="Learn about DuoMe"
           >
             <div className="flex items-center space-x-1">
               <FileTextOutlined className="text-lg" />
@@ -94,7 +94,7 @@ export function Header() {
                 ? 'text-gray-600/90 hover:text-gray-900'
                 : 'text-gray-600 hover:text-blue-600'
             } transition-all hover:-translate-y-0.5`}
-            href="https://github.com/mindverse/Second-Me"
+            href="https://github.com/prob-Avahh-real/DuoMe"
             rel="noopener noreferrer"
             target="_blank"
           >

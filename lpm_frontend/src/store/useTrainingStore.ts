@@ -90,7 +90,7 @@ const defaultTrainingProgress: TrainProgress = {
     },
     {
       current_step: null,
-      name: 'Training to create Second Me',
+      name: 'Training to create DuoMe',
       progress: 0.0,
       status: 'pending',
       steps: [

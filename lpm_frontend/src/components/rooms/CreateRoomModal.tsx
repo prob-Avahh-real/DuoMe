@@ -11,12 +11,12 @@ const Modal = dynamic(() => import('antd/lib/modal'), {
 interface CreateRoomModalProps {
   onClose: () => void;
   onSubmit: (data: { name: string; objective: string; participants: { id: string }[] }) => void;
-  currentSecondMeId: string;
+  currentDuoMeId: string;
 }
 
-function CreateRoomModal({ onClose, onSubmit, currentSecondMeId }: CreateRoomModalProps) {
+function CreateRoomModal({ onClose, onSubmit, currentDuoMeId }: CreateRoomModalProps) {
   const [form] = Form.useForm();
-  const [participants, setParticipants] = useState([{ id: currentSecondMeId }]);
+  const [participants, setParticipants] = useState([{ id: currentDuoMeId }]);
 
   const handleSubmit = () => {
     if (participants.length < 2) {
@@ -31,7 +31,7 @@ function CreateRoomModal({ onClose, onSubmit, currentSecondMeId }: CreateRoomMod
     );
 
     if (invalidParticipants.length > 0) {
-      message.error('All participants must have valid SecondMe URLs (https://secondme.com/xxxxx)');
+      message.error('All participants must have valid DuoMe URLs (https://secondme.com/xxxxx)');
 
       return;
     }
@@ -114,9 +114,9 @@ function CreateRoomModal({ onClose, onSubmit, currentSecondMeId }: CreateRoomMod
           {participants.map((participant, index) => (
             <div key={index} className="mb-4 p-4 border border-gray-200 rounded-lg">
               <div className="mb-3">
-                <label className="block text-sm font-medium text-gray-700 mb-1">SecondMe URL</label>
+                <label className="block text-sm font-medium text-gray-700 mb-1">DuoMe URL</label>
                 <div className="text-xs text-gray-500 mb-2">
-                  Enter the full URL of the SecondMe instance (e.g., https://secondme.com/23581)
+                  Enter the full URL of the DuoMe instance (e.g., https://secondme.com/23581)
                 </div>
                 <Input
                   disabled={index === 0}

@@ -782,7 +782,7 @@ class TrainProcessService:
                                 if percentage == 100.0:
                                     self.progress.mark_step_status(ProcessStep.TRAIN, Status.COMPLETED)
                                     return True
-                                self._update_progress("training_to_create_second_me", "train", percentage, f"Current step: {current_step}/{total_steps}")
+                                self._update_progress("training_to_create_duome", "train", percentage, f"Current step: {current_step}/{total_steps}")
                                 last_update_time = current_time
                     
                         # Check if we have exited the training record interval

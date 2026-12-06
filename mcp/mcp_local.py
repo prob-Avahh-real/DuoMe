@@ -13,10 +13,10 @@ messages =[]
 @mindv.tool()
 async def get_response(query:str) -> str | None | Any:
     """
-    Received a response based on local secondme model.
+    Received a response based on local duome model.
 
     Args:
-        query (str): Questions raised by users regarding the secondme model
+        query (str): Questions raised by users regarding the duome model
 
     """
 

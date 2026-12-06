@@ -44,7 +44,7 @@ const Menu = () => {
   }, [loadInfo]);
 
   const name = useMemo(() => {
-    return loadInfo?.name || 'Second Me';
+    return loadInfo?.name || 'DuoMe';
   }, [loadInfo]);
 
   const statusJudge = async (path: string, e: any) => {
@@ -89,7 +89,7 @@ const Menu = () => {
     }
   };
 
-  const handleDeleteSecondMe = () => {
+  const handleDeleteDuoMe = () => {
     if (!loadInfo) return;
 
     setDeleteConfirmText('');
@@ -97,7 +97,7 @@ const Menu = () => {
   };
 
   const handleConfirmDelete = async () => {
-    if (deleteConfirmText !== 'DELETE SECOND ME') return;
+    if (deleteConfirmText !== 'DELETE DUOME') return;
 
     setDeleteConfirmLoading(true);
 
@@ -116,8 +116,8 @@ const Menu = () => {
         router.push(ROUTER_PATH.HOME);
       }
     } catch (error) {
-      console.error('Error deleting Second Me:', error);
-      message.error('Failed to delete Second Me');
+      console.error('Error deleting DuoMe:', error);
+      message.error('Failed to delete DuoMe');
     } finally {
       setDeleteConfirmLoading(false);
       setDeleteModalVisible(false);
@@ -176,8 +176,8 @@ const Menu = () => {
                     }`}
                     href={tab.path}
                     onClick={(e) => {
-                      // For Train Second Me, show tutorial instead of navigation
-                      if (tab.name !== 'Train Second Me') {
+                      // For Train DuoMe, show tutorial instead of navigation
+                      if (tab.name !== 'Train DuoMe') {
                         statusJudge(tab.path, e);
                       }
                     }}
@@ -298,7 +298,7 @@ const Menu = () => {
 
             <button
               className="w-full flex items-center justify-start  gap-2 px-3 py-2 text-sm text-red-600 hover:text-red-700 rounded-md transition-colors hover:bg-red-50"
-              onClick={() => handleDeleteSecondMe()}
+              onClick={() => handleDeleteDuoMe()}
             >
               <TrashIcon className="w-4 h-4 shrink-0" />
               <span
@@ -307,14 +307,14 @@ const Menu = () => {
                   isSidebarCollapsed ? 'opacity-0' : 'opacity-100'
                 )}
               >
-                Delete Second Me
+                Delete DuoMe
               </span>
             </button>
           </div>
         </div>
       </div>
 
-      {/* Delete Second Me Confirmation Modal */}
+      {/* Delete DuoMe Confirmation Modal */}
       <Modal
         footer={[
           <Button key="cancel" onClick={() => setDeleteModalVisible(false)}>
@@ -323,7 +323,7 @@ const Menu = () => {
           <Button
             key="delete"
             danger
-            disabled={deleteConfirmText !== 'DELETE SECOND ME'}
+            disabled={deleteConfirmText !== 'DELETE DUOME'}
             loading={deleteConfirmLoading}
             onClick={handleConfirmDelete}
             type="primary"
@@ -346,19 +346,19 @@ const Menu = () => {
           </p>
           <div className="bg-red-50 p-3 border border-red-200 rounded-md">
             <p className="text-sm text-red-700">
-              To confirm deletion, please type <span className="font-bold">DELETE SECOND ME</span>{' '}
+              To confirm deletion, please type <span className="font-bold">DELETE DUOME</span>{' '}
               in the field below:
             </p>
           </div>
           <Input
             onChange={(e) => setDeleteConfirmText(e.target.value)}
-            placeholder="Type DELETE SECOND ME to confirm"
-            status={deleteConfirmText && deleteConfirmText !== 'DELETE SECOND ME' ? 'error' : ''}
+            placeholder="Type DELETE DUOME to confirm"
+            status={deleteConfirmText && deleteConfirmText !== 'DELETE DUOME' ? 'error' : ''}
             value={deleteConfirmText}
           />
-          {deleteConfirmText && deleteConfirmText !== 'DELETE SECOND ME' && (
+          {deleteConfirmText && deleteConfirmText !== 'DELETE DUOME' && (
             <p className="text-red-500 text-sm">
-              Text does not match. Please type exactly: DELETE SECOND ME
+              Text does not match. Please type exactly: DELETE DUOME
             </p>
           )}
         </div>

@@ -15,7 +15,7 @@ import ChatBubbleIcon from '@/components/svgs/ChatBubbleIcon';
 
 export const tabs = [
   {
-    name: 'Create Second Me',
+    name: 'Create DuoMe',
     path: ROUTER_PATH.TRAIN,
     icon: <SettingsIcon className="w-5 h-5" />,
     subTabs: [
@@ -30,7 +30,7 @@ export const tabs = [
         icon: <UploadIcon className="w-4 h-4" />
       },
       {
-        name: 'Train Second Me',
+        name: 'Train DuoMe',
         path: ROUTER_PATH.TRAIN_TRAINING,
         icon: <TrainingIcon className="w-4 h-4" />
       }
@@ -54,7 +54,7 @@ export const tabs = [
     ]
   },
   {
-    name: 'Second Me Services',
+    name: 'DuoMe Services',
     path: ROUTER_PATH.APPLICATIONS,
     icon: <AppsIcon className="w-5 h-5" />,
     subTabs: [

@@ -2,7 +2,7 @@
 
 import { Button, Space } from 'antd';
 import { useState } from 'react';
-import SecondMeChatAPI from './components/SecondMeChatAPI';
+import DuoMeChatAPI from './components/DuoMeChatAPI';
 import BridgeModeAPI from './components/BridgeModeAPI';
 import classNames from 'classnames';
 
@@ -24,7 +24,7 @@ const APIMode = () => {
             )}
             onClick={() => handleTabChange('1')}
           >
-            Second Me Chat API
+            DuoMe Chat API
           </Button>
           <Button
             className={classNames(
@@ -39,7 +39,7 @@ const APIMode = () => {
       </div>
 
       <div className="mt-4">
-        {activeTab === '1' && <SecondMeChatAPI />}
+        {activeTab === '1' && <DuoMeChatAPI />}
         {activeTab === '2' && <BridgeModeAPI />}
       </div>
     </div>

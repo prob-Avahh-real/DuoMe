@@ -23,7 +23,7 @@ const trainSectionInfo: Record<string, TrainSectionInfo> = {
   upload: {
     name: 'Upload Memories',
     description:
-      'Share your experiences with your SecondMe so it can learn to think and respond like you. ' +
+      'Share your experiences with your DuoMe so it can learn to think and respond like you. ' +
       "Each memory you upload becomes part of your AI's lived experience, helping it understand your perspective, values, and communication style. " +
       'The more personal context you provide, the more authentic your digital twin becomes.',
     features: [
@@ -62,7 +62,7 @@ export default function TrainPage() {
   // Title and explanation section
   const pageTitle = 'Upload Memories';
   const pageDescription =
-    "Upload content that helps your AI understand you better. These aren't just files—they're experiences and ideas for your Second Me to live through. By processing these memories, your AI learns to see the world as you do, adopting your unique perspective and decision-making patterns.";
+    "Upload content that helps your AI understand you better. These aren't just files—they're experiences and ideas for your DuoMe to live through. By processing these memories, your AI learns to see the world as you do, adopting your unique perspective and decision-making patterns.";
 
   const router = useRouter();
   const containerRef = useRef<HTMLDivElement>(null);

@@ -62,7 +62,7 @@ ifeq ($(WINDOWS),1)
 	@echo  ███████║███████╗╚██████╗╚██████╔╝██║ ╚████║██████╔╝      ██║ ╚═╝ ██║███████╗
 	@echo  ╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚═════╝       ╚═╝     ╚═╝╚══════╝
 	@echo.
-	@echo SECOND-ME MAKEFILE COMMANDS
+	@echo DUOME MAKEFILE COMMANDS
 	@echo ------------------------------
 	@echo.
 	@echo LOCAL COMMANDS:
@@ -104,7 +104,7 @@ else
 	@echo ' ███████║███████╗╚██████╗╚██████╔╝██║ ╚████║██████╔╝      ██║ ╚═╝ ██║███████╗'
 	@echo ' ╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚═════╝       ╚═╝     ╚═╝╚══════╝'
 	@echo "$(COLOR_RESET)"
-	@echo "$(COLOR_BOLD)Second-Me Makefile Commands$(COLOR_RESET)"
+	@echo "$(COLOR_BOLD)DuoMe Makefile Commands$(COLOR_RESET)"
 	@echo "$(COLOR_GRAY)$$(date)$(COLOR_RESET)\n"
 	@echo ""
 	@echo "$(COLOR_GREEN)▶ LOCAL COMMANDS:$(COLOR_RESET)"
@@ -285,10 +285,10 @@ docker-check-cuda:
 	@echo "Checking CUDA support in Docker containers..."
 ifeq ($(WINDOWS),1)
 	@echo Running CUDA support check in backend container
-	@docker exec second-me-backend /app/check_gpu_support.sh || echo No GPU support detected in backend container
+	@docker exec duome-backend /app/check_gpu_support.sh || echo No GPU support detected in backend container
 else
 	@echo "$(COLOR_CYAN)Running CUDA support check in backend container:$(COLOR_RESET)"
-	@docker exec second-me-backend /app/check_gpu_support.sh || echo "$(COLOR_RED)No GPU support detected in backend container$(COLOR_RESET)"
+	@docker exec duome-backend /app/check_gpu_support.sh || echo "$(COLOR_RED)No GPU support detected in backend container$(COLOR_RESET)"
 endif
 
 install:

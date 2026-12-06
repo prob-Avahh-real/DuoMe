@@ -120,7 +120,7 @@ class TrainProgress:
                     ]
                 },
                 {
-                    "name": "Training to create Second Me",
+                    "name": "Training to create DuoMe",
                     "progress": 0.0,
                     "status": "pending",
                     "current_step": None,

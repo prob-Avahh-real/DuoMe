@@ -22,11 +22,11 @@ export default function ShareSpaceModal({
 
   useEffect(() => {
     if (isRegistered) {
-      const secondMe = JSON.parse(localStorage.getItem('registeredUpload') || '{}');
+      const duoMe = JSON.parse(localStorage.getItem('registeredUpload') || '{}');
 
       // TODO Later replace with IP address returned from backend
       setShareUrl(
-        `https://app.secondme.io/space/${secondMe.upload_name}/${secondMe.instance_id}/${space_id}`
+        `https://app.secondme.io/space/${duoMe.upload_name}/${duoMe.instance_id}/${space_id}`
       );
     }
   }, [isRegistered, space_id]);
@@ -65,7 +65,7 @@ export default function ShareSpaceModal({
           </div>
         ) : (
           <div className="text-center text-red-500">
-            Please register this Second Me before sharing
+            Please register this DuoMe before sharing
           </div>
         )}
       </Modal>

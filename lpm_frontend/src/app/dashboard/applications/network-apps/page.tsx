@@ -199,7 +199,7 @@ export default function NetworkApps() {
                         const urlParts = url.split('/');
 
                         if (urlParts.length >= 4) {
-                          return urlParts[3]; // This should be the Second Me name
+                          return urlParts[3]; // This should be the DuoMe name
                         }
 
                         return url.split('/').pop() || `Participant ${index}`;
@@ -271,7 +271,7 @@ export default function NetworkApps() {
         <div>
           <h1 className="text-2xl font-bold text-gray-900">My Network Apps</h1>
           <p className="mt-2 text-sm text-gray-600">
-            Create a multi-AI collaboration space where multiple Second Mes work together to
+            Create a multi-AI collaboration space where multiple DuoMes work together to
             complete shared missions.
           </p>
         </div>
@@ -305,7 +305,7 @@ export default function NetworkApps() {
       )}
 
       <CreateSpaceModal
-        currentSecondMe={`https://app.secondme.io/${currentRegisteredUpload?.upload_name}/${currentRegisteredUpload?.instance_id}`}
+        currentDuoMe={`https://app.secondme.io/${currentRegisteredUpload?.upload_name}/${currentRegisteredUpload?.instance_id}`}
         onClose={() => setShowCreateModal(false)}
         onSubmit={handleCreateSpace}
         open={showCreateModal}

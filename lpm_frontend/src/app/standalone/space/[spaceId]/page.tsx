@@ -182,11 +182,11 @@ export default function SpaceDetail() {
                     // Extract name from participant URL more effectively
                     const extractNameFromUrl = (url: string): string => {
                       try {
-                        // Try to extract name from URL pattern like http://43.130.9.122:5173/secondMeName/instanceId
+                        // Try to extract name from URL pattern like http://43.130.9.122:5173/duoMeName/instanceId
                         const urlParts = url.split('/');
 
                         if (urlParts.length >= 4) {
-                          return urlParts[3]; // This should be the Second Me name
+                          return urlParts[3]; // This should be the DuoMe name
                         }
 
                         return url.split('/').pop() || `Participant ${index}`;
@@ -272,7 +272,7 @@ export default function SpaceDetail() {
                                       const urlParts = url.split('/');
 
                                       if (urlParts.length >= 4) {
-                                        return urlParts[3]; // This should be the Second Me name
+                                        return urlParts[3]; // This should be the DuoMe name
                                       }
 
                                       return url.split('/').pop() || 'Participant';

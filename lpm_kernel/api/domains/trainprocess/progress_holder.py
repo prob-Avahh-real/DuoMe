@@ -45,9 +45,9 @@ class TrainProgressHolder:
             ProcessStep.REINFORCE_IDENTITY: "prepare_training_data_for_deep_comprehension",
             ProcessStep.AUGMENT_CONTENT_RETENTION: "prepare_training_data_for_deep_comprehension",
 
-            ProcessStep.TRAIN: "training_to_create_second_me",
-            ProcessStep.MERGE_WEIGHTS: "training_to_create_second_me",
-            ProcessStep.CONVERT_MODEL: "training_to_create_second_me",
+            ProcessStep.TRAIN: "training_to_create_duome",
+            ProcessStep.MERGE_WEIGHTS: "training_to_create_duome",
+            ProcessStep.CONVERT_MODEL: "training_to_create_duome",
         }
         
         self._load_progress()

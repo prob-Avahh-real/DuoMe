@@ -171,7 +171,7 @@ export default function Roleplay() {
         <div>
           <h1 className="text-2xl font-bold text-gray-900">My Roleplay Apps</h1>
           <p className="mt-2 text-sm text-gray-600">
-            {`Create and manage specialized 'roles' for your Second Me. Each role has a specific
+            {`Create and manage specialized 'roles' for your DuoMe. Each role has a specific
             purpose, style, or domain.`}
           </p>
         </div>
@@ -216,7 +216,7 @@ export default function Roleplay() {
             </svg>
             <h3 className="mt-4 text-lg font-medium text-gray-900">No apps created</h3>
             <p className="mt-1 text-sm text-gray-500">
-              Get started by creating your first SecondMe app!
+              Get started by creating your first DuoMe app!
             </p>
           </div>
         </div>

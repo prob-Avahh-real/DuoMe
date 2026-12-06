@@ -1,24 +1,24 @@
 # Contributing Guide
 
-Second Me is an open and friendly community. We are dedicated to building a collaborative, inspiring, and exuberant open source community for our members. Everyone is more than welcome to join our community to get help and to contribute to Second Me.
+DuoMe is an open and friendly community. We are dedicated to building a collaborative, inspiring, and exuberant open source community for our members. Everyone is more than welcome to join our community to get help and to contribute to DuoMe.
 
-The Second Me community welcomes various forms of contributions, including code, non-code contributions, documentation, and more.
+The DuoMe community welcomes various forms of contributions, including code, non-code contributions, documentation, and more.
 
 ## How to Contribute
 
 | Contribution Type | Details |
 |------------------|---------|
-| Report a bug | You can file an issue to report a bug with Second Me |
+| Report a bug | You can file an issue to report a bug with DuoMe |
 | Contribute code | You can contribute your code by fixing a bug or implementing a feature |
-| Code Review | If you are an active contributor or committer of Second Me, you can help us review pull requests |
+| Code Review | If you are an active contributor or committer of DuoMe, you can help us review pull requests |
 | Documentation | You can contribute documentation changes by fixing a documentation bug or proposing new content |
 
 ## Before Contributing
-* Sign [CLA of Mindverse](https://cla-assistant.io/mindverse/Second-Me)
+* Sign [CLA of Mindverse](https://cla-assistant.io/prob-Avahh-real/DuoMe)
   
 ## Here is a checklist to prepare and submit your PR (pull request).
-* Create your own GitHub branch by forking Second Me
-* Checkout [README](README.md) for how to deploy Second Me.
+* Create your own GitHub branch by forking DuoMe
+* Checkout [README](README.md) for how to deploy DuoMe.
 * Push changes to your personal fork.
 * Create a PR with a detailed description, if commit messages do not express themselves.
 * Submit PR for review and address all feedbacks.
@@ -63,20 +63,20 @@ feature/new-feature +----------- ... --> Feature Development (from master)
 ### Step 1: Fork and Clone (External Contributors Only)
 If you're an external contributor, you need to fork the repository first:
 
-1. Visit https://github.com/Mindverse/Second-Me
+1. Visit https://github.com/prob-Avahh-real/DuoMe
 2. Click the "Fork" button in the top-right corner
 3. Clone your fork to your local machine:
 ```bash
 cd working_dir
 # Replace USERNAME with your GitHub username
-git clone git@github.com:USERNAME/Second-Me.git
-cd Second-Me
+git clone git@github.com:USERNAME/DuoMe.git
+cd DuoMe
 ```
 
 4. Configure upstream remote:
 ```bash
 # Add the upstream repository
-git remote add upstream git@github.com:Mindverse/Second-Me.git
+git remote add upstream git@github.com:prob-Avahh-real/DuoMe.git
 
 # Verify your remotes
 git remote -v
@@ -136,7 +136,7 @@ git push origin feature/your-feature-name
 1. Visit the repository (or your fork)
 2. Click "Compare & Pull Request"
 3. Select:
-   - Base repository: `Mindverse/Second-Me`
+   - Base repository: `prob-Avahh-real/DuoMe`
    - Base branch: `develop` (all features and fixes go to develop first)
    - Head repository: Your repository
    - Compare branch: `feature/your-feature-name`
